@@ -1,0 +1,6 @@
+{
+  "runId": "20261218_122923",
+  "tests": {
+    "chromium › 11_Web_select_dropdown\\28_L1_dropdown.spec.ts › verify dropdowns": "timedOut"
+  }
+}

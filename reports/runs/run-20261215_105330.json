@@ -1,0 +1,6 @@
+{
+  "runId": "20261215_105330",
+  "tests": {
+    "chromium › LabTask\\06_StackDemo.spec.ts › stackdemo": "timedOut"
+  }
+}

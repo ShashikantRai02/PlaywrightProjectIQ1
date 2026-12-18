@@ -1,0 +1,6 @@
+{
+  "runId": "20261218_141449",
+  "tests": {
+    "chromium › 11_Web_select_dropdown\\29_L2_dropdown.spec.ts › verify dropdown": "passed"
+  }
+}
