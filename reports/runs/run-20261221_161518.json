@@ -1,0 +1,6 @@
+{
+  "runId": "20261221_161518",
+  "tests": {
+    "chromium › 13_JS_Alerts\\34_JSConfirm.spec.ts › JS confirm": "passed"
+  }
+}

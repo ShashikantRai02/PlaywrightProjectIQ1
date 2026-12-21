@@ -1,0 +1,6 @@
+{
+  "runId": "20261220_220756",
+  "tests": {
+    "chromium › 12_iframe_windows\\32_Windows.spec.ts › window switching in playwright": "passed"
+  }
+}
