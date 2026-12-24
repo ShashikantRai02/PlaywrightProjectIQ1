@@ -1,0 +1,1103 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: 14_SVG\36_svg_basics.spec.ts >> verify the svg elements
+- Location: tests\14_SVG\36_svg_basics.spec.ts:3:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: page.waitForLoadState: Test timeout of 30000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+    - generic [ref=e16]:
+      - textbox "Search for products, brands and more" [ref=e18]: macmini
+      - button [active] [ref=e19] [cursor=pointer]
+    - link "Login" [ref=e28] [cursor=pointer]:
+      - /url: /login?ret=%2Fsearch%3Fq%3Dmacmini%26otracker%3Dsearch%26otracker1%3Dsearch%26marketplace%3DFLIPKART%26as-show%3Doff%26as%3Doff
+    - link "Become a Seller" [ref=e30] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+    - generic [ref=e32]: More
+    - link "Cart" [ref=e42] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+  - generic [ref=e50]:
+    - generic [ref=e51] [cursor=pointer]: Electronics
+    - generic [ref=e54] [cursor=pointer]: TVs & Appliances
+    - generic [ref=e57] [cursor=pointer]: Men
+    - generic [ref=e60] [cursor=pointer]: Women
+    - generic [ref=e63] [cursor=pointer]: Baby & Kids
+    - generic [ref=e66] [cursor=pointer]: Home & Furniture
+    - generic [ref=e69] [cursor=pointer]: Sports, Books & More
+    - link "Flights" [ref=e72] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=e73] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+  - generic [ref=e74]:
+    - generic [ref=e75]:
+      - generic [ref=e79]:
+        - generic [ref=e80]: Filters
+        - generic [ref=e84]:
+          - generic [ref=e85]: CATEGORIES
+          - generic [ref=e87]:
+            - img [ref=e89] [cursor=pointer]
+            - link "Computers" [ref=e91] [cursor=pointer]:
+              - /url: /computers/pr?sid=6bo&q=macmini&otracker=categorytree
+          - generic [ref=e93]:
+            - img [ref=e95] [cursor=pointer]
+            - link "Desktop PCs" [ref=e97] [cursor=pointer]:
+              - /url: /computers/desktop-pcs/pr?sid=6bo,nl4&q=macmini&otracker=categorytree
+          - generic [ref=e99]:
+            - img [ref=e101] [cursor=pointer]
+            - link "Mini PCs" [ref=e103] [cursor=pointer]:
+              - /url: /computers/desktop-pcs/mini-pcs/pr?sid=6bo,nl4,okr&q=macmini&otracker=categorytree
+        - generic [ref=e104]:
+          - generic [ref=e105]: Price
+          - generic [ref=e116]:
+            - generic [ref=e117] [cursor=pointer]
+            - generic [ref=e124]:
+              - generic [ref=e125]: .
+              - generic [ref=e126]: .
+              - generic [ref=e127]: .
+              - generic [ref=e128]: .
+              - generic [ref=e129]: .
+              - generic [ref=e130]: .
+              - generic [ref=e131]: .
+              - generic [ref=e132]: .
+              - generic: .
+          - generic [ref=e133]:
+            - combobox [ref=e135]:
+              - option "Min" [selected]
+              - option "20000"
+              - option "40000"
+              - option "50000"
+              - option "60000"
+              - option "75000"
+              - option "100000"
+              - option "150000"
+            - generic [ref=e136]: to
+            - combobox [ref=e138]:
+              - option "20000"
+              - option "40000"
+              - option "50000"
+              - option "60000"
+              - option "75000"
+              - option "100000"
+              - option "150000"
+              - option "150000+" [selected]
+        - generic [ref=e139]:
+          - generic [ref=e140] [cursor=pointer]
+          - generic [ref=e145]: "?"
+        - generic [ref=e147]: Brand
+        - generic [ref=e152]: Customer Ratings
+        - generic [ref=e157]:
+          - generic [ref=e158] [cursor=pointer]: Offers
+          - generic [ref=e163]:
+            - generic "Special Price" [ref=e164] [cursor=pointer]
+            - generic "Buy More, Save More" [ref=e169] [cursor=pointer]
+        - generic [ref=e174]: Discount
+        - generic [ref=e179]: Operating System
+        - generic [ref=e184]: Ram
+        - generic [ref=e189]: Type
+        - generic [ref=e194]: GST Invoice Available
+        - generic [ref=e199]: Country Of Origin
+        - generic [ref=e204]: New Arrivals
+        - generic [ref=e209]: Internal Storage Capacity
+        - generic [ref=e214]: Availability
+      - generic [ref=e219]:
+        - generic [ref=e222]:
+          - generic [ref=e223]:
+            - link "Home" [ref=e225] [cursor=pointer]:
+              - /url: /
+            - link "Computers" [ref=e229] [cursor=pointer]:
+              - /url: /computers/pr?sid=6bo&marketplace=FLIPKART
+            - link "Desktop PCs" [ref=e233] [cursor=pointer]:
+              - /url: /computers/desktop-pcs/pr?sid=6bo,nl4&marketplace=FLIPKART
+            - link "Mini PCs" [ref=e237] [cursor=pointer]:
+              - /url: /computers/desktop-pcs/mini-pcs/pr?sid=6bo,nl4,okr&marketplace=FLIPKART
+          - generic [ref=e238]: Showing 1 – 40 of 1,823 results for "mac mini"
+          - generic [ref=e239]:
+            - text: Show results for
+            - link "macmini" [ref=e240] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&augment=false
+            - text: instead
+          - generic [ref=e241]:
+            - generic [ref=e242]: Sort By
+            - generic [ref=e243]: Relevance
+            - generic [ref=e244] [cursor=pointer]: Popularity
+            - generic [ref=e245] [cursor=pointer]: Price -- Low to High
+            - generic [ref=e246] [cursor=pointer]: Price -- High to Low
+            - generic [ref=e247] [cursor=pointer]: Newest First
+        - generic [ref=e249]:
+          - generic [ref=e251]:
+            - link [ref=e252] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhql4hn-a-os-m6-0-gb-graphics-card-16-na-512-ssd-pc/p/itma7b12a48799a9?pid=MPCHQMCBFTTQPBDW&lid=LSTMPCHQMCBFTTQPBDWS4H4AM&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMCBFTTQPBDW.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Apple Mac mini MHQL4HN/A - Mac OS, M6, M6, 0 GB Graphics Card, 16 GB NA, 512 GB SSD Mini PC" [ref=e256]
+            - link "Apple Mac mini MHQL4HN/A - Mac OS, M6, M6, 0 GB Graphic..." [ref=e261] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhql4hn-a-os-m6-0-gb-graphics-card-16-na-512-ssd-pc/p/itma7b12a48799a9?pid=MPCHQMCBFTTQPBDW&lid=LSTMPCHQMCBFTTQPBDWS4H4AM&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMCBFTTQPBDW.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e262]:
+              - generic [ref=e263]: "4.7"
+              - text: (15)
+            - link "₹1,09,990 ₹1,23,900 11% off" [ref=e268] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhql4hn-a-os-m6-0-gb-graphics-card-16-na-512-ssd-pc/p/itma7b12a48799a9?pid=MPCHQMCBFTTQPBDW&lid=LSTMPCHQMCBFTTQPBDWS4H4AM&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMCBFTTQPBDW.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e269]:
+                - generic [ref=e270]: ₹1,09,990
+                - generic [ref=e271]: ₹1,23,900
+                - generic [ref=e272]: 11% off
+            - generic [ref=e273]: Hot Deal
+          - generic [ref=e277]:
+            - link [ref=e278] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhqm4hn-a-os-m6-0-gb-graphics-card-24-na-512-ssd-pc/p/itm12feb30928cf4?pid=MPCHQMDBZSPCSBGZ&lid=LSTMPCHQMDBZSPCSBGZVEDAR4&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMDBZSPCSBGZ.SEARCH&ppt=sp&ppn=sp&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Apple Mac mini MHQM4HN/A - Mac OS, M6, M6, 0 GB Graphics Card, 24 GB NA, 512 GB SSD Mini PC" [ref=e282]
+            - link "Apple Mac mini MHQM4HN/A - Mac OS, M6, M6, 0 GB Graphic..." [ref=e287] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhqm4hn-a-os-m6-0-gb-graphics-card-24-na-512-ssd-pc/p/itm12feb30928cf4?pid=MPCHQMDBZSPCSBGZ&lid=LSTMPCHQMDBZSPCSBGZVEDAR4&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMDBZSPCSBGZ.SEARCH&ppt=sp&ppn=sp&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e288]:
+              - generic [ref=e289]: "5"
+              - text: (9)
+            - link "₹1,47,900" [ref=e292] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhqm4hn-a-os-m6-0-gb-graphics-card-24-na-512-ssd-pc/p/itm12feb30928cf4?pid=MPCHQMDBZSPCSBGZ&lid=LSTMPCHQMDBZSPCSBGZVEDAR4&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMDBZSPCSBGZ.SEARCH&ppt=sp&ppn=sp&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e296]:
+              - generic [ref=e297]: Upto
+              - generic [ref=e298]: ₹64,500
+              - generic [ref=e299]: Off on Exchange
+          - generic [ref=e301]:
+            - link [ref=e302] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhqn4hn-a-os-m5-pro-0-gb-graphics-card-24-na-512-ssd-pc/p/itm8ce4dadec6f73?pid=MPCHQMDBFV4H2GFG&lid=LSTMPCHQMDBFV4H2GFGHLXVEM&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_3&otracker=search&otracker1=search&fm=Search&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMDBFV4H2GFG.SEARCH&ppt=sp&ppn=sp&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Apple Mac mini MHQN4HN/A - Mac OS, M5 Pro, M5 Pro, 0 GB Graphics Card, 24 GB NA, 512 GB SSD Mini PC" [ref=e306]
+            - link "Apple Mac mini MHQN4HN/A - Mac OS, M5 Pro, M5 Pro, 0 GB..." [ref=e311] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhqn4hn-a-os-m5-pro-0-gb-graphics-card-24-na-512-ssd-pc/p/itm8ce4dadec6f73?pid=MPCHQMDBFV4H2GFG&lid=LSTMPCHQMDBFV4H2GFGHLXVEM&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_3&otracker=search&otracker1=search&fm=Search&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMDBFV4H2GFG.SEARCH&ppt=sp&ppn=sp&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e312]:
+              - generic [ref=e313]: "4.8"
+              - text: (6)
+            - link "₹1,98,990 ₹2,09,900 5% off" [ref=e316] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhqn4hn-a-os-m5-pro-0-gb-graphics-card-24-na-512-ssd-pc/p/itm8ce4dadec6f73?pid=MPCHQMDBFV4H2GFG&lid=LSTMPCHQMDBFV4H2GFGHLXVEM&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_3&otracker=search&otracker1=search&fm=Search&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.MPCHQMDBFV4H2GFG.SEARCH&ppt=sp&ppn=sp&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e317]:
+                - generic [ref=e318]: ₹1,98,990
+                - generic [ref=e319]: ₹2,09,900
+                - generic [ref=e320]: 5% off
+            - generic [ref=e321]: Hot Deal
+          - generic [ref=e325]:
+            - link [ref=e326] [cursor=pointer]:
+              - /url: /apple-mac-mini-mgnt3hn-a-m1-chip-8-gb-ram-integrated-8-core-gpu-graphics-512-ssd-capacity-mac-os-big-sur-microtower/p/itme7675cf277b41?pid=CPUFXESGGTTGEWZA&lid=LSTCPUFXESGGTTGEWZA1INCSF&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_4&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUFXESGGTTGEWZA.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Apple Mac Mini (MGNT3HN/A) M1 Chip (8 GB RAM/integrated 8-core GPU Graphics/512 GB SSD Capacity/Mac OS Big Sur) Microtower" [ref=e330]
+            - link "Apple Mac Mini (MGNT3HN/A) M1 Chip (8 GB RAM/integrated..." [ref=e335] [cursor=pointer]:
+              - /url: /apple-mac-mini-mgnt3hn-a-m1-chip-8-gb-ram-integrated-8-core-gpu-graphics-512-ssd-capacity-mac-os-big-sur-microtower/p/itme7675cf277b41?pid=CPUFXESGGTTGEWZA&lid=LSTCPUFXESGGTTGEWZA1INCSF&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_4&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUFXESGGTTGEWZA.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e336]:
+              - generic [ref=e337]: "4.7"
+              - text: (98)
+            - link "₹84,900" [ref=e342] [cursor=pointer]:
+              - /url: /apple-mac-mini-mgnt3hn-a-m1-chip-8-gb-ram-integrated-8-core-gpu-graphics-512-ssd-capacity-mac-os-big-sur-microtower/p/itme7675cf277b41?pid=CPUFXESGGTTGEWZA&lid=LSTCPUFXESGGTTGEWZA1INCSF&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_4&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUFXESGGTTGEWZA.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e345]: Hot Deal
+        - generic [ref=e349]:
+          - generic [ref=e351]:
+            - link [ref=e352] [cursor=pointer]:
+              - /url: /apple-mac-mini-mxng2hn-a-core-i5-8-gb-ram-intel-uhd-graphics-630-graphics-512-ssd-capacity-mac-os-catalina-tower/p/itm42ae808c8b871?pid=CPUFQXEMFPGQKVC5&lid=LSTCPUFQXEMFPGQKVC5TZNS0G&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_5&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUFQXEMFPGQKVC5.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Apple Mac Mini (MXNG2HN/A) Core i5 (8 GB RAM/Intel UHD Graphics 630 Graphics/512 GB SSD Capacity/Mac OS Catalina) Mini Tower" [ref=e356]
+            - link "Apple Mac Mini (MXNG2HN/A) Core i5 (8 GB RAM/Intel UHD ..." [ref=e361] [cursor=pointer]:
+              - /url: /apple-mac-mini-mxng2hn-a-core-i5-8-gb-ram-intel-uhd-graphics-630-graphics-512-ssd-capacity-mac-os-catalina-tower/p/itm42ae808c8b871?pid=CPUFQXEMFPGQKVC5&lid=LSTCPUFQXEMFPGQKVC5TZNS0G&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_5&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUFQXEMFPGQKVC5.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹1,04,900" [ref=e364] [cursor=pointer]:
+              - /url: /apple-mac-mini-mxng2hn-a-core-i5-8-gb-ram-intel-uhd-graphics-630-graphics-512-ssd-capacity-mac-os-catalina-tower/p/itm42ae808c8b871?pid=CPUFQXEMFPGQKVC5&lid=LSTCPUFQXEMFPGQKVC5TZNS0G&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_5&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUFQXEMFPGQKVC5.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e367]: Only few left
+          - generic [ref=e371]:
+            - link [ref=e372] [cursor=pointer]:
+              - /url: /asus-tuf-gaming-t500-2026-desktop-core-5-16-gb-ram-nvidia-geforce-rtx-3050-graphics-1-tb-ssd-capacity-windows-11-home-64-bit-6-graphics-memory-mini-tower-ms-office/p/itm244e8e49c3647?pid=CPUHHPRZHXG7KT4G&lid=LSTCPUHHPRZHXG7KT4GA8RFD6&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_6&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeGePmIMlyNd-Kjf8dkAmIriUxdtbHVHcS-1bQRIge4-gmoe70o0WPEpQfVFnW6pkWED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS TUF Gaming T500(2026) Gaming Desktop Core 5 (16 GB RAM/NVIDIA GeForce RTX 3050 Graphics/1 TB SSD Capacity/Windows 11 Home (64-bit)/6 GB Graphics Memory) Mini Tower with MS Office" [ref=e376]
+            - link "ASUS TUF Gaming T500(2026) Gaming Desktop Core 5 (16 GB..." [ref=e385] [cursor=pointer]:
+              - /url: /asus-tuf-gaming-t500-2026-desktop-core-5-16-gb-ram-nvidia-geforce-rtx-3050-graphics-1-tb-ssd-capacity-windows-11-home-64-bit-6-graphics-memory-mini-tower-ms-office/p/itm244e8e49c3647?pid=CPUHHPRZHXG7KT4G&lid=LSTCPUHHPRZHXG7KT4GA8RFD6&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_6&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeGePmIMlyNd-Kjf8dkAmIriUxdtbHVHcS-1bQRIge4-gmoe70o0WPEpQfVFnW6pkWED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹1,00,990 ₹1,08,990 7% off" [ref=e388] [cursor=pointer]:
+              - /url: /asus-tuf-gaming-t500-2026-desktop-core-5-16-gb-ram-nvidia-geforce-rtx-3050-graphics-1-tb-ssd-capacity-windows-11-home-64-bit-6-graphics-memory-mini-tower-ms-office/p/itm244e8e49c3647?pid=CPUHHPRZHXG7KT4G&lid=LSTCPUHHPRZHXG7KT4GA8RFD6&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_6&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeGePmIMlyNd-Kjf8dkAmIriUxdtbHVHcS-1bQRIge4-gmoe70o0WPEpQfVFnW6pkWED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e389]:
+                - generic [ref=e390]: ₹1,00,990
+                - generic [ref=e391]: ₹1,08,990
+                - generic [ref=e392]: 7% off
+            - generic [ref=e393]: Hot Deal
+          - generic [ref=e397]:
+            - link [ref=e398] [cursor=pointer]:
+              - /url: /ncs-intel-core-i7-6700-8mb-cache-up-4-00-ghz-thinkcentre-micro-desktop-sol-mini-pc-core-i7-6th-generation-processor-32-gb-ram-intel-ultra-hd-4k-graphics-1-tb-ssd-capacity-windows-11-pro-tower-ms-office/p/itm1cc783a0d912b?pid=CPUH8Q9CM3SHP3BN&lid=LSTCPUH8Q9CM3SHP3BNVQVCRI&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_7&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUH8Q9CM3SHP3BN.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "NCS Intel® Core™ i7-6700 [8MB Cache, Up to 4.00 GHz]-ThinkCentre Micro Desktop [SOL] Mini PC - Core i7 (6th Generation) Processor (32 GB RAM/Intel® Ultra HD 4K Graphics/1 TB SSD Capacity/Windows 11 Pro) Mini Tower with MS Office" [ref=e402]
+            - link "NCS Intel® Core™ i7-6700 [8MB Cache, Up to 4.00 GHz]-Th..." [ref=e407] [cursor=pointer]:
+              - /url: /ncs-intel-core-i7-6700-8mb-cache-up-4-00-ghz-thinkcentre-micro-desktop-sol-mini-pc-core-i7-6th-generation-processor-32-gb-ram-intel-ultra-hd-4k-graphics-1-tb-ssd-capacity-windows-11-pro-tower-ms-office/p/itm1cc783a0d912b?pid=CPUH8Q9CM3SHP3BN&lid=LSTCPUH8Q9CM3SHP3BNVQVCRI&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_7&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUH8Q9CM3SHP3BN.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹56,690 ₹1,14,000 50% off" [ref=e408] [cursor=pointer]:
+              - /url: /ncs-intel-core-i7-6700-8mb-cache-up-4-00-ghz-thinkcentre-micro-desktop-sol-mini-pc-core-i7-6th-generation-processor-32-gb-ram-intel-ultra-hd-4k-graphics-1-tb-ssd-capacity-windows-11-pro-tower-ms-office/p/itm1cc783a0d912b?pid=CPUH8Q9CM3SHP3BN&lid=LSTCPUH8Q9CM3SHP3BNVQVCRI&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_7&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUH8Q9CM3SHP3BN.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e409]:
+                - generic [ref=e410]: ₹56,690
+                - generic [ref=e411]: ₹1,14,000
+                - generic [ref=e412]: 50% off
+            - generic [ref=e413]: Bank Offer
+          - generic [ref=e417]:
+            - link [ref=e418] [cursor=pointer]:
+              - /url: /ncs-core-i7-6th-gen-8mb-cache-up-4-00-ghz-thinkcentre-micro-desktop-dcd-intel-core-6700-processor-lenovo-mini-pc-32-gb-ram-intel-uhd-530-4k-graphics-1-tb-ssd-capacity-windows-11-pro-tower-ms-office/p/itm545b307b80035?pid=CPUH8Q9CZAZSU6VB&lid=LSTCPUH8Q9CZAZSU6VB345S8F&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_8&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUH8Q9CZAZSU6VB.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "NCS Core™ i7 (6th Gen) [8MB Cache, Up to 4.00 GHz] - ThinkCentre Micro Desktop [DCD] Intel Core i7 - 6700 Processor - Lenovo Mini PC (32 GB RAM/Intel® UHD 530 4K Graphics/1 TB SSD Capacity/Windows 11 Pro) Mini Tower with MS Office" [ref=e422]
+            - link "NCS Core™ i7 (6th Gen) [8MB Cache, Up to 4.00 GHz] - Th..." [ref=e427] [cursor=pointer]:
+              - /url: /ncs-core-i7-6th-gen-8mb-cache-up-4-00-ghz-thinkcentre-micro-desktop-dcd-intel-core-6700-processor-lenovo-mini-pc-32-gb-ram-intel-uhd-530-4k-graphics-1-tb-ssd-capacity-windows-11-pro-tower-ms-office/p/itm545b307b80035?pid=CPUH8Q9CZAZSU6VB&lid=LSTCPUH8Q9CZAZSU6VB345S8F&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_8&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUH8Q9CZAZSU6VB.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹56,703 ₹1,14,000 50% off" [ref=e428] [cursor=pointer]:
+              - /url: /ncs-core-i7-6th-gen-8mb-cache-up-4-00-ghz-thinkcentre-micro-desktop-dcd-intel-core-6700-processor-lenovo-mini-pc-32-gb-ram-intel-uhd-530-4k-graphics-1-tb-ssd-capacity-windows-11-pro-tower-ms-office/p/itm545b307b80035?pid=CPUH8Q9CZAZSU6VB&lid=LSTCPUH8Q9CZAZSU6VB345S8F&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_8&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUH8Q9CZAZSU6VB.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e429]:
+                - generic [ref=e430]: ₹56,703
+                - generic [ref=e431]: ₹1,14,000
+                - generic [ref=e432]: 50% off
+            - generic [ref=e433]: Only few left
+        - generic [ref=e437]:
+          - generic [ref=e439]:
+            - link [ref=e440] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-bfst-lt-mini-computer-processor-3-40-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itma8d51827eb265?pid=CPUHT4MFUGYJRBP2&lid=LSTCPUHT4MFUGYJRBP2GUKWTV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_9&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4MFUGYJRBP2.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM Core™ i5 (7th Gen) [4 Cores, 4 Threads, 6MB Cache, Up to 3.80 GHz] [BFST-LT] Mini Computer Core™ i5 Processor [4 Cores, 4 Threads, 6MB Cache, 3.40 GHz] (8 GB RAM/Intel® HD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e444]
+            - link "SMARTLAM Core™ i5 (7th Gen) [4 Cores, 4 Threads, 6MB Ca..." [ref=e449] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-bfst-lt-mini-computer-processor-3-40-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itma8d51827eb265?pid=CPUHT4MFUGYJRBP2&lid=LSTCPUHT4MFUGYJRBP2GUKWTV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_9&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4MFUGYJRBP2.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹28,942 ₹57,888 50% off" [ref=e450] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-bfst-lt-mini-computer-processor-3-40-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itma8d51827eb265?pid=CPUHT4MFUGYJRBP2&lid=LSTCPUHT4MFUGYJRBP2GUKWTV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_9&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4MFUGYJRBP2.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e451]:
+                - generic [ref=e452]: ₹28,942
+                - generic [ref=e453]: ₹57,888
+                - generic [ref=e454]: 50% off
+            - generic [ref=e455]: Bank Offer
+          - generic [ref=e459]:
+            - link [ref=e460] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7500-4-cores-4-threads-6mb-smart-cache-up-3-80-ghz-bilx-lt-7th-generation-core-mini-computer-8-gb-ram-intel-uhd-630-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm3d17a717a7aee?pid=CPUHTAYDTHPUUNHV&lid=LSTCPUHTAYDTHPUUNHVO3UWID&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_10&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAYDTHPUUNHV.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "TURTLE TECHSAI Core™ i5 - 7500 [4 Cores, 4 Threads, 6MB Smart Cache, Up to 3.80 GHz] [BILX-LT] 7th Generation Core i5 | Mini Computer (8 GB RAM/Intel® UHD 630 Graphics/256 GB SSD Capacity/Windows 11 Pro) Ultra Tower with MS Office" [ref=e464]
+            - link "TURTLE TECHSAI Core™ i5 - 7500 [4 Cores, 4 Threads, 6MB..." [ref=e469] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7500-4-cores-4-threads-6mb-smart-cache-up-3-80-ghz-bilx-lt-7th-generation-core-mini-computer-8-gb-ram-intel-uhd-630-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm3d17a717a7aee?pid=CPUHTAYDTHPUUNHV&lid=LSTCPUHTAYDTHPUUNHVO3UWID&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_10&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAYDTHPUUNHV.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹28,112 ₹56,228 50% off" [ref=e470] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7500-4-cores-4-threads-6mb-smart-cache-up-3-80-ghz-bilx-lt-7th-generation-core-mini-computer-8-gb-ram-intel-uhd-630-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm3d17a717a7aee?pid=CPUHTAYDTHPUUNHV&lid=LSTCPUHTAYDTHPUUNHVO3UWID&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_10&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAYDTHPUUNHV.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e471]:
+                - generic [ref=e472]: ₹28,112
+                - generic [ref=e473]: ₹56,228
+                - generic [ref=e474]: 50% off
+            - generic [ref=e475]: Bank Offer
+          - generic [ref=e479]:
+            - link [ref=e480] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-aio-ryzen-5-8-gb-ddr5-512-ssd-windows-11-home-23-8-inch-screen-ideacentre-24arr9-ms-office/p/itm44c318637eb89?pid=AIOHZJRRMYAZ6JGR&lid=LSTAIOHZJRRMYAZ6JGRYA4POU&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_11&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcQY2Fsu-29HefucdHhYc7y447SJjrgfJ9MXWddz8tPWGWFzVpoye0iaIghDLH07kKbb6izzNp0asVk94PgU_ph9QWMJPI4egdmz5nn89L_DQ%3D%3D&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Lenovo IdeaCentre AIO Ryzen 5 (8 GB DDR5/512 GB SSD/Windows 11 Home/23.8 Inch Screen/IdeaCentre AIO 24ARR9) with MS Office" [ref=e484]
+            - link "Lenovo IdeaCentre AIO Ryzen 5 (8 GB DDR5/512 GB SSD/Win..." [ref=e493] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-aio-ryzen-5-8-gb-ddr5-512-ssd-windows-11-home-23-8-inch-screen-ideacentre-24arr9-ms-office/p/itm44c318637eb89?pid=AIOHZJRRMYAZ6JGR&lid=LSTAIOHZJRRMYAZ6JGRYA4POU&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_11&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcQY2Fsu-29HefucdHhYc7y447SJjrgfJ9MXWddz8tPWGWFzVpoye0iaIghDLH07kKbb6izzNp0asVk94PgU_ph9QWMJPI4egdmz5nn89L_DQ%3D%3D&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e494]:
+              - generic [ref=e495]: "4.5"
+              - text: (15)
+            - link "₹68,990 ₹1,27,690 45% off" [ref=e500] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-aio-ryzen-5-8-gb-ddr5-512-ssd-windows-11-home-23-8-inch-screen-ideacentre-24arr9-ms-office/p/itm44c318637eb89?pid=AIOHZJRRMYAZ6JGR&lid=LSTAIOHZJRRMYAZ6JGRYA4POU&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_11&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcQY2Fsu-29HefucdHhYc7y447SJjrgfJ9MXWddz8tPWGWFzVpoye0iaIghDLH07kKbb6izzNp0asVk94PgU_ph9QWMJPI4egdmz5nn89L_DQ%3D%3D&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e501]:
+                - generic [ref=e502]: ₹68,990
+                - generic [ref=e503]: ₹1,27,690
+                - generic [ref=e504]: 45% off
+            - generic [ref=e506]:
+              - generic [ref=e507]: Upto
+              - generic [ref=e508]: ₹48,400
+              - generic [ref=e509]: Off on Exchange
+          - generic [ref=e511]:
+            - link [ref=e512] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-03100u029w-14th-gen-core-3-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit/p/itm519db313e6e9d?pid=CPUHMSHHVSCVPCTV&lid=LSTCPUHMSHHVSCVPCTVIL9PTN&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_12&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeLHL_lk24uSqzzgSpsxBOdMMzn-ntChGrk3Dy0qQ26rmYksVIGWd5EkUJ3YcAf-SCED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS V501 Mini Tower PC, (V501MV-03100U029W), 14th Gen Core 3 (8 GB RAM/Intel Integrated UHD Graphics/512 GB SSD Capacity/Windows 11 Home (64-bit)) Mini Tower" [ref=e516]
+            - link "ASUS V501 Mini Tower PC, (V501MV-03100U029W), 14th Gen ..." [ref=e525] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-03100u029w-14th-gen-core-3-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit/p/itm519db313e6e9d?pid=CPUHMSHHVSCVPCTV&lid=LSTCPUHMSHHVSCVPCTVIL9PTN&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_12&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeLHL_lk24uSqzzgSpsxBOdMMzn-ntChGrk3Dy0qQ26rmYksVIGWd5EkUJ3YcAf-SCED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e526]:
+              - generic [ref=e527]: "4.3"
+              - text: (3)
+            - link "₹53,990 ₹77,990 30% off" [ref=e530] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-03100u029w-14th-gen-core-3-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit/p/itm519db313e6e9d?pid=CPUHMSHHVSCVPCTV&lid=LSTCPUHMSHHVSCVPCTVIL9PTN&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_12&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeLHL_lk24uSqzzgSpsxBOdMMzn-ntChGrk3Dy0qQ26rmYksVIGWd5EkUJ3YcAf-SCED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e531]:
+                - generic [ref=e532]: ₹53,990
+                - generic [ref=e533]: ₹77,990
+                - generic [ref=e534]: 30% off
+            - generic [ref=e536]:
+              - generic [ref=e537]: Upto
+              - generic [ref=e538]: ₹40,900
+              - generic [ref=e539]: Off on Exchange
+        - generic [ref=e541]:
+          - generic [ref=e543]:
+            - link [ref=e544] [cursor=pointer]:
+              - /url: /smartlam-core-i5-4-cores-4-threads-3-40-ghz-bwmd-lt-mini-desktop-7th-generation-processor-8-gb-ram-intel-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm5b6c0bf14a7b0?pid=CPUHT3EGVD6ZVZNJ&lid=LSTCPUHT3EGVD6ZVZNJIFU53G&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_13&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3EGVD6ZVZNJ.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM Core i5 [4 Cores, 4 Threads, 3.40 GHz] [BWMD-LT] Mini Desktop | Core i5 (7th Generation) Processor (8 GB RAM/Intel HD 630 Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e548]
+            - link "SMARTLAM Core i5 [4 Cores, 4 Threads, 3.40 GHz] [BWMD-L..." [ref=e553] [cursor=pointer]:
+              - /url: /smartlam-core-i5-4-cores-4-threads-3-40-ghz-bwmd-lt-mini-desktop-7th-generation-processor-8-gb-ram-intel-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm5b6c0bf14a7b0?pid=CPUHT3EGVD6ZVZNJ&lid=LSTCPUHT3EGVD6ZVZNJIFU53G&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_13&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3EGVD6ZVZNJ.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹30,263 ₹60,528 50% off" [ref=e554] [cursor=pointer]:
+              - /url: /smartlam-core-i5-4-cores-4-threads-3-40-ghz-bwmd-lt-mini-desktop-7th-generation-processor-8-gb-ram-intel-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm5b6c0bf14a7b0?pid=CPUHT3EGVD6ZVZNJ&lid=LSTCPUHT3EGVD6ZVZNJIFU53G&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_13&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3EGVD6ZVZNJ.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e555]:
+                - generic [ref=e556]: ₹30,263
+                - generic [ref=e557]: ₹60,528
+                - generic [ref=e558]: 50% off
+            - generic [ref=e559]: Bank Offer
+          - generic [ref=e563]:
+            - link [ref=e564] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-3-40-ghz-atep-lt-mini-gaming-desktop-core-generation-8-gb-ram-intel-ultra-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm54a2e82716b0f?pid=CPUHT4B4E9QGPG5A&lid=LSTCPUHT4B4E9QGPG5AEKINTY&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_14&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4B4E9QGPG5A.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM Core™ i5 (7th Gen) [4 Cores, 4 Threads, 6MB Cache, 3.40 GHz] [ATEP-LT] Mini Gaming Desktop Core i5 (7th Generation) (8 GB RAM/Intel Ultra HD 630 Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e568]
+            - link "SMARTLAM Core™ i5 (7th Gen) [4 Cores, 4 Threads, 6MB Ca..." [ref=e573] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-3-40-ghz-atep-lt-mini-gaming-desktop-core-generation-8-gb-ram-intel-ultra-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm54a2e82716b0f?pid=CPUHT4B4E9QGPG5A&lid=LSTCPUHT4B4E9QGPG5AEKINTY&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_14&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4B4E9QGPG5A.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹30,464 ₹60,928 50% off" [ref=e574] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-3-40-ghz-atep-lt-mini-gaming-desktop-core-generation-8-gb-ram-intel-ultra-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm54a2e82716b0f?pid=CPUHT4B4E9QGPG5A&lid=LSTCPUHT4B4E9QGPG5AEKINTY&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_14&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4B4E9QGPG5A.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e575]:
+                - generic [ref=e576]: ₹30,464
+                - generic [ref=e577]: ₹60,928
+                - generic [ref=e578]: 50% off
+            - generic [ref=e579]: Only few left
+          - generic [ref=e583]:
+            - link [ref=e584] [cursor=pointer]:
+              - /url: /device-st-soultech-core-i5-7th-gen-4-cores-4-threads-6mb-smart-cache-up-3-80-ghz-bczl-lt-mini-gaming-desktop-intel-core-8-gb-ram-intel-uhd-630-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itme2f768c54d7ea?pid=CPUHTAWRK8T7MWZG&lid=LSTCPUHTAWRK8T7MWZGHY9VVV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_15&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAWRK8T7MWZG.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "DEVICE OF ST SOULTECH Core i5 7th Gen [4 Cores, 4 Threads, 6MB Smart Cache, Up to 3.80 GHz] [BCZL-LT] Mini Gaming Desktop Intel® Core™ i5 [4 Cores, 4 Threads, Up to 3.80 GHz] (8 GB RAM/Intel® UHD 630 Graphics/256 GB SSD Capacity/Windows 11 Pro) Ultra Tower with MS Office" [ref=e588]
+            - link "DEVICE OF ST SOULTECH Core i5 7th Gen [4 Cores, 4 Threa..." [ref=e593] [cursor=pointer]:
+              - /url: /device-st-soultech-core-i5-7th-gen-4-cores-4-threads-6mb-smart-cache-up-3-80-ghz-bczl-lt-mini-gaming-desktop-intel-core-8-gb-ram-intel-uhd-630-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itme2f768c54d7ea?pid=CPUHTAWRK8T7MWZG&lid=LSTCPUHTAWRK8T7MWZGHY9VVV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_15&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAWRK8T7MWZG.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹29,410 ₹58,820 50% off" [ref=e594] [cursor=pointer]:
+              - /url: /device-st-soultech-core-i5-7th-gen-4-cores-4-threads-6mb-smart-cache-up-3-80-ghz-bczl-lt-mini-gaming-desktop-intel-core-8-gb-ram-intel-uhd-630-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itme2f768c54d7ea?pid=CPUHTAWRK8T7MWZG&lid=LSTCPUHTAWRK8T7MWZGHY9VVV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_15&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAWRK8T7MWZG.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e595]:
+                - generic [ref=e596]: ₹29,410
+                - generic [ref=e597]: ₹58,820
+                - generic [ref=e598]: 50% off
+            - generic [ref=e599]: Bank Offer
+          - generic [ref=e603]:
+            - link [ref=e604] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-aorr-lt-mini-desktop-pc-core-processor-4-cores-4-threads-6mb-cache-upto-3-80-ghz-8-gb-ram-intel-hd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm2d7d74b68506e?pid=CPUHT37G6FGPYKFE&lid=LSTCPUHT37G6FGPYKFEUPWLEB&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_16&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT37G6FGPYKFE.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM 7th Generation Core™ i5 [AORR-LT] Mini Desktop PC Core i5 Processor [4 Cores, 4 Threads, 6MB Cache, Upto 3.80 GHz] (8 GB RAM/Intel HD 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e608]
+            - link "SMARTLAM 7th Generation Core™ i5 [AORR-LT] Mini Desktop..." [ref=e613] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-aorr-lt-mini-desktop-pc-core-processor-4-cores-4-threads-6mb-cache-upto-3-80-ghz-8-gb-ram-intel-hd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm2d7d74b68506e?pid=CPUHT37G6FGPYKFE&lid=LSTCPUHT37G6FGPYKFEUPWLEB&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_16&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT37G6FGPYKFE.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹32,423 ₹64,848 50% off" [ref=e614] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-aorr-lt-mini-desktop-pc-core-processor-4-cores-4-threads-6mb-cache-upto-3-80-ghz-8-gb-ram-intel-hd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm2d7d74b68506e?pid=CPUHT37G6FGPYKFE&lid=LSTCPUHT37G6FGPYKFEUPWLEB&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_16&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT37G6FGPYKFE.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e615]:
+                - generic [ref=e616]: ₹32,423
+                - generic [ref=e617]: ₹64,848
+                - generic [ref=e618]: 50% off
+            - generic [ref=e619]: Bank Offer
+        - generic [ref=e623]:
+          - generic [ref=e625]:
+            - link [ref=e626] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kwc3006ws-ms/p/itmb61ab001f031c?pid=AIOHNHKVFMCV8XZM&lid=LSTAIOHNHKVFMCV8XZMHKZXXQ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_17&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHfwdZDCB4MH3oIJf0FDTrD31js5J90L9vf-2bY1GOBv1_6OvNM0KekTHWSkgukxlsyH1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Basic*, (i3 14th Gen) Core 3 (8 GB DDR5/256 GB SSD/Windows 11 Home/23.8 Inch Screen/V440VAB-KWC3006WS) with MS Office" [ref=e630]
+            - link "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Bas..." [ref=e639] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kwc3006ws-ms/p/itmb61ab001f031c?pid=AIOHNHKVFMCV8XZM&lid=LSTAIOHNHKVFMCV8XZMHKZXXQ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_17&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHfwdZDCB4MH3oIJf0FDTrD31js5J90L9vf-2bY1GOBv1_6OvNM0KekTHWSkgukxlsyH1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e640]:
+              - generic [ref=e641]: "4.5"
+              - text: (35)
+            - link "₹65,990 ₹1,12,990 41% off" [ref=e644] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kwc3006ws-ms/p/itmb61ab001f031c?pid=AIOHNHKVFMCV8XZM&lid=LSTAIOHNHKVFMCV8XZMHKZXXQ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_17&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHfwdZDCB4MH3oIJf0FDTrD31js5J90L9vf-2bY1GOBv1_6OvNM0KekTHWSkgukxlsyH1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e645]:
+                - generic [ref=e646]: ₹65,990
+                - generic [ref=e647]: ₹1,12,990
+                - generic [ref=e648]: 41% off
+            - generic [ref=e650]:
+              - generic [ref=e651]: Upto
+              - generic [ref=e652]: ₹48,400
+              - generic [ref=e653]: Off on Exchange
+          - generic [ref=e655]:
+            - link [ref=e656] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irh9-intel-core-i7-13620h-32-gb-ram-integrated-uhd-graphics-graphics-1-tb-ssd-capacity-windows-11-home-64-bit-microtower/p/itm32f48378c65af?pid=CPUHPBRYSSGPGJQG&lid=LSTCPUHPBRYSSGPGJQGDMROPH&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_18&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcmNkTudRhHhxUWR1b3LbNrl_CuM0OnD6lM1SP42Ke_JdGSy_nCjWhNk-LHKSPhecpIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Lenovo IdeaCentre Tower 08IRH9 Intel Core i7-13620H (32 GB RAM/Integrated Intel UHD Graphics Graphics/1 TB SSD Capacity/Windows 11 Home (64-bit)) Microtower" [ref=e660]
+            - link "Lenovo IdeaCentre Tower 08IRH9 Intel Core i7-13620H (32..." [ref=e669] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irh9-intel-core-i7-13620h-32-gb-ram-integrated-uhd-graphics-graphics-1-tb-ssd-capacity-windows-11-home-64-bit-microtower/p/itm32f48378c65af?pid=CPUHPBRYSSGPGJQG&lid=LSTCPUHPBRYSSGPGJQGDMROPH&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_18&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcmNkTudRhHhxUWR1b3LbNrl_CuM0OnD6lM1SP42Ke_JdGSy_nCjWhNk-LHKSPhecpIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹1,33,990 ₹2,24,890 40% off" [ref=e670] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irh9-intel-core-i7-13620h-32-gb-ram-integrated-uhd-graphics-graphics-1-tb-ssd-capacity-windows-11-home-64-bit-microtower/p/itm32f48378c65af?pid=CPUHPBRYSSGPGJQG&lid=LSTCPUHPBRYSSGPGJQGDMROPH&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_18&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcmNkTudRhHhxUWR1b3LbNrl_CuM0OnD6lM1SP42Ke_JdGSy_nCjWhNk-LHKSPhecpIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e671]:
+                - generic [ref=e672]: ₹1,33,990
+                - generic [ref=e673]: ₹2,24,890
+                - generic [ref=e674]: 40% off
+            - generic [ref=e676]:
+              - generic [ref=e677]: Upto
+              - generic [ref=e678]: ₹64,500
+              - generic [ref=e679]: Off on Exchange
+          - generic [ref=e681]:
+            - link [ref=e682] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-processor-alex-lt-7th-generation-mini-computer-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itme4110914907f9?pid=CPUHT37FUEAFBCJ7&lid=LSTCPUHT37FUEAFBCJ71ABOOI&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_19&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT37FUEAFBCJ7.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM 7th Generation Core™ i5 Processor [ALEX-LT] Core™ i5 (7th Generation) | Mini Computer (8 GB RAM/Intel® UHD 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e686]
+            - link "SMARTLAM 7th Generation Core™ i5 Processor [ALEX-LT] Co..." [ref=e691] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-processor-alex-lt-7th-generation-mini-computer-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itme4110914907f9?pid=CPUHT37FUEAFBCJ7&lid=LSTCPUHT37FUEAFBCJ71ABOOI&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_19&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT37FUEAFBCJ7.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹30,063 ₹60,128 50% off" [ref=e692] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-processor-alex-lt-7th-generation-mini-computer-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itme4110914907f9?pid=CPUHT37FUEAFBCJ7&lid=LSTCPUHT37FUEAFBCJ71ABOOI&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_19&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT37FUEAFBCJ7.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e693]:
+                - generic [ref=e694]: ₹30,063
+                - generic [ref=e695]: ₹60,128
+                - generic [ref=e696]: 50% off
+            - generic [ref=e697]: Bank Offer
+          - generic [ref=e701]:
+            - link [ref=e702] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-generation-admx-lt-intel-core-4-cores-4-threads-6mb-cache-3-40-ghz-mini-desktop-pc-8-gb-ram-intel-ultra-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmd2c094c2021f5?pid=CPUHT4H9PYGU37KU&lid=LSTCPUHT4H9PYGU37KU9D2VNH&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_20&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4H9PYGU37KU.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM Core™ i5 (7th Generation) [ADMX-LT] Intel Core i5 [4 Cores, 4 Threads, 6MB Cache, 3.40 GHz] - Mini Desktop PC (8 GB RAM/Intel® Ultra HD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e706]
+            - link "SMARTLAM Core™ i5 (7th Generation) [ADMX-LT] Intel Core..." [ref=e711] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-generation-admx-lt-intel-core-4-cores-4-threads-6mb-cache-3-40-ghz-mini-desktop-pc-8-gb-ram-intel-ultra-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmd2c094c2021f5?pid=CPUHT4H9PYGU37KU&lid=LSTCPUHT4H9PYGU37KU9D2VNH&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_20&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4H9PYGU37KU.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹29,863 ₹59,728 50% off" [ref=e712] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-generation-admx-lt-intel-core-4-cores-4-threads-6mb-cache-3-40-ghz-mini-desktop-pc-8-gb-ram-intel-ultra-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmd2c094c2021f5?pid=CPUHT4H9PYGU37KU&lid=LSTCPUHT4H9PYGU37KU9D2VNH&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_20&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4H9PYGU37KU.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e713]:
+                - generic [ref=e714]: ₹29,863
+                - generic [ref=e715]: ₹59,728
+                - generic [ref=e716]: 50% off
+            - generic [ref=e717]: Bank Offer
+        - generic [ref=e721]:
+          - generic [ref=e723]:
+            - link [ref=e724] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-05210h006ws-14th-gen-core-5-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit-ms-office/p/itm19472e6945bca?pid=CPUHKUHFBSENR7EG&lid=LSTCPUHKUHFBSENR7EGRJRGKY&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_21&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHflUi1Czya-F0LEqd9QeoYLbbgnH_4X5oN9yA-zddcI7zAEzaaeaeFqngCegFXOPxKED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS V501 Mini Tower PC, (V501MV-05210H006WS), 14th Gen Core 5 (8 GB RAM/Intel Integrated UHD Graphics/512 GB SSD Capacity/Windows 11 Home (64-bit)) Mini Tower with MS Office" [ref=e728]
+            - link "ASUS V501 Mini Tower PC, (V501MV-05210H006WS), 14th Gen..." [ref=e737] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-05210h006ws-14th-gen-core-5-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit-ms-office/p/itm19472e6945bca?pid=CPUHKUHFBSENR7EG&lid=LSTCPUHKUHFBSENR7EGRJRGKY&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_21&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHflUi1Czya-F0LEqd9QeoYLbbgnH_4X5oN9yA-zddcI7zAEzaaeaeFqngCegFXOPxKED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹72,990 ₹1,02,990 29% off" [ref=e740] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-05210h006ws-14th-gen-core-5-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit-ms-office/p/itm19472e6945bca?pid=CPUHKUHFBSENR7EG&lid=LSTCPUHKUHFBSENR7EGRJRGKY&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_21&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHflUi1Czya-F0LEqd9QeoYLbbgnH_4X5oN9yA-zddcI7zAEzaaeaeFqngCegFXOPxKED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e741]:
+                - generic [ref=e742]: ₹72,990
+                - generic [ref=e743]: ₹1,02,990
+                - generic [ref=e744]: 29% off
+            - generic [ref=e746]:
+              - generic [ref=e747]: Upto
+              - generic [ref=e748]: ₹48,400
+              - generic [ref=e749]: Off on Exchange
+          - generic [ref=e751]:
+            - link [ref=e752] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irh9-intel-core-i5-13420h-8-gb-ram-integrated-uhd-graphics-graphics-512-ssd-capacity-windows-11-home-64-bit-mini/p/itmfd49a79e74eab?pid=CPUHZJS8NXR5GHHV&lid=LSTCPUHZJS8NXR5GHHV7QCOHU&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_22&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHdaQsHfcj-KPHmtMYdEppzdrpe3qWhvaDajSt_jsNQBf0qGy9zh-D7pVkZvUNC6jO1IB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Lenovo IdeaCentre Tower 08IRH9 Intel Core i5-13420H (8 GB RAM/Integrated Intel UHD Graphics Graphics/512 GB SSD Capacity/Windows 11 Home (64-bit)) Mini Tower" [ref=e756]
+            - link "Lenovo IdeaCentre Tower 08IRH9 Intel Core i5-13420H (8 ..." [ref=e765] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irh9-intel-core-i5-13420h-8-gb-ram-integrated-uhd-graphics-graphics-512-ssd-capacity-windows-11-home-64-bit-mini/p/itmfd49a79e74eab?pid=CPUHZJS8NXR5GHHV&lid=LSTCPUHZJS8NXR5GHHV7QCOHU&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_22&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHdaQsHfcj-KPHmtMYdEppzdrpe3qWhvaDajSt_jsNQBf0qGy9zh-D7pVkZvUNC6jO1IB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹86,990 ₹1,43,890 39% off" [ref=e766] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irh9-intel-core-i5-13420h-8-gb-ram-integrated-uhd-graphics-graphics-512-ssd-capacity-windows-11-home-64-bit-mini/p/itmfd49a79e74eab?pid=CPUHZJS8NXR5GHHV&lid=LSTCPUHZJS8NXR5GHHV7QCOHU&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_22&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHdaQsHfcj-KPHmtMYdEppzdrpe3qWhvaDajSt_jsNQBf0qGy9zh-D7pVkZvUNC6jO1IB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e767]:
+                - generic [ref=e768]: ₹86,990
+                - generic [ref=e769]: ₹1,43,890
+                - generic [ref=e770]: 39% off
+            - generic [ref=e772]:
+              - generic [ref=e773]: Upto
+              - generic [ref=e774]: ₹64,500
+              - generic [ref=e775]: Off on Exchange
+          - generic [ref=e777]:
+            - link [ref=e778] [cursor=pointer]:
+              - /url: /turtle-techsai-7th-generation-core-i5-processor-acbz-lt-mini-desktop-pc-intel-core-7th-generation-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm1cd6fbf5349e0?pid=CPUHT856WGH9ZFYV&lid=LSTCPUHT856WGH9ZFYVWSHQEW&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_23&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT856WGH9ZFYV.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "TURTLE TECHSAI 7th Generation Core™ i5 Processor [ACBZ-LT] Mini Desktop PC Intel Core i5 (7th Generation) (8 GB RAM/Intel® HD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e782]
+            - link "TURTLE TECHSAI 7th Generation Core™ i5 Processor [ACBZ-..." [ref=e787] [cursor=pointer]:
+              - /url: /turtle-techsai-7th-generation-core-i5-processor-acbz-lt-mini-desktop-pc-intel-core-7th-generation-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm1cd6fbf5349e0?pid=CPUHT856WGH9ZFYV&lid=LSTCPUHT856WGH9ZFYVWSHQEW&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_23&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT856WGH9ZFYV.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹31,223 ₹62,448 50% off" [ref=e788] [cursor=pointer]:
+              - /url: /turtle-techsai-7th-generation-core-i5-processor-acbz-lt-mini-desktop-pc-intel-core-7th-generation-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm1cd6fbf5349e0?pid=CPUHT856WGH9ZFYV&lid=LSTCPUHT856WGH9ZFYVWSHQEW&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_23&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT856WGH9ZFYV.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e789]:
+                - generic [ref=e790]: ₹31,223
+                - generic [ref=e791]: ₹62,448
+                - generic [ref=e792]: 50% off
+            - generic [ref=e793]: Bank Offer
+          - generic [ref=e797]:
+            - link [ref=e798] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-agnj-lt-core-processor-3-40-mini-desktop-8-gb-ram-intel-ultra-hd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmd07280d31b872?pid=CPUHT4HBAJ5A35ET&lid=LSTCPUHT4HBAJ5A35ETIXXIA1&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_24&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4HBAJ5A35ET.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM Core™ i5 7th Gen [4 Cores, 4 Threads, 6MB Cache, Up to 3.80 GHz] [AGNJ-LT] Core i5 Processor [4 Cores, 4 Threads, 6MB Cache, 3.40 GHz] Mini Desktop (8 GB RAM/Intel Ultra HD 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e802]
+            - link "SMARTLAM Core™ i5 7th Gen [4 Cores, 4 Threads, 6MB Cach..." [ref=e807] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-agnj-lt-core-processor-3-40-mini-desktop-8-gb-ram-intel-ultra-hd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmd07280d31b872?pid=CPUHT4HBAJ5A35ET&lid=LSTCPUHT4HBAJ5A35ETIXXIA1&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_24&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4HBAJ5A35ET.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹31,903 ₹63,808 50% off" [ref=e808] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-agnj-lt-core-processor-3-40-mini-desktop-8-gb-ram-intel-ultra-hd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmd07280d31b872?pid=CPUHT4HBAJ5A35ET&lid=LSTCPUHT4HBAJ5A35ETIXXIA1&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_24&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4HBAJ5A35ET.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e809]:
+                - generic [ref=e810]: ₹31,903
+                - generic [ref=e811]: ₹63,808
+                - generic [ref=e812]: 50% off
+            - generic [ref=e813]: Bank Offer
+        - generic [ref=e817]:
+          - generic [ref=e819]:
+            - link [ref=e820] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-cgif-lt-mini-desktop-generation-core-8-gb-ram-intel-uhd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm45ae5736962a0?pid=CPUHTBXQTMA6VNJ3&lid=LSTCPUHTBXQTMA6VNJ3FJQQZR&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_25&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTBXQTMA6VNJ3.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "TURTLE TECHSAI Core i5 7th Gen [4 Cores, 4 Threads, 6MB Cache, Up to 3.80 GHz] [CGIF-LT] Mini Desktop | 7th Generation Core™ i5 (8 GB RAM/Intel UHD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Ultra Tower with MS Office" [ref=e824]
+            - link "TURTLE TECHSAI Core i5 7th Gen [4 Cores, 4 Threads, 6MB..." [ref=e829] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-cgif-lt-mini-desktop-generation-core-8-gb-ram-intel-uhd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm45ae5736962a0?pid=CPUHTBXQTMA6VNJ3&lid=LSTCPUHTBXQTMA6VNJ3FJQQZR&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_25&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTBXQTMA6VNJ3.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹29,241 ₹58,484 50% off" [ref=e830] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-cgif-lt-mini-desktop-generation-core-8-gb-ram-intel-uhd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm45ae5736962a0?pid=CPUHTBXQTMA6VNJ3&lid=LSTCPUHTBXQTMA6VNJ3FJQQZR&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_25&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTBXQTMA6VNJ3.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e831]:
+                - generic [ref=e832]: ₹29,241
+                - generic [ref=e833]: ₹58,484
+                - generic [ref=e834]: 50% off
+            - generic [ref=e835]: Bank Offer
+          - generic [ref=e839]:
+            - link [ref=e840] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-processor-bveh-lt-core-4-cores-4-threads-6mb-cache-3-40-ghz-mini-computer-8-gb-ram-intel-ultra-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm9eb8efd5d14b7?pid=CPUHT3EJDFB5CJBA&lid=LSTCPUHT3EJDFB5CJBANDJXFR&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_26&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3EJDFB5CJBA.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM 7th Generation Core™ i5 Processor [BVEH-LT] Core i5 [4 Cores, 4 Threads, 6MB Cache, 3.40 GHz] Mini Computer (8 GB RAM/Intel Ultra HD 630 Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e844]
+            - link "SMARTLAM 7th Generation Core™ i5 Processor [BVEH-LT] Co..." [ref=e849] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-processor-bveh-lt-core-4-cores-4-threads-6mb-cache-3-40-ghz-mini-computer-8-gb-ram-intel-ultra-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm9eb8efd5d14b7?pid=CPUHT3EJDFB5CJBA&lid=LSTCPUHT3EJDFB5CJBANDJXFR&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_26&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3EJDFB5CJBA.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹29,383 ₹58,768 50% off" [ref=e850] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-processor-bveh-lt-core-4-cores-4-threads-6mb-cache-3-40-ghz-mini-computer-8-gb-ram-intel-ultra-hd-630-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm9eb8efd5d14b7?pid=CPUHT3EJDFB5CJBA&lid=LSTCPUHT3EJDFB5CJBANDJXFR&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_26&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3EJDFB5CJBA.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e851]:
+                - generic [ref=e852]: ₹29,383
+                - generic [ref=e853]: ₹58,768
+                - generic [ref=e854]: 50% off
+            - generic [ref=e855]: Bank Offer
+          - generic [ref=e859]:
+            - link [ref=e860] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08ias10-intel-core-ultra-5-225-16-gb-ram-integrated-graphics-graphics-512-ssd-capacity-windows-11-home-64-bit-mini/p/itm30424edc24211?pid=CPUHMQHRVUHH9222&lid=LSTCPUHMQHRVUHH9222FDEYNQ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_27&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHf0tGgpdxFYD8Z7XvYZ2LrBlptyuZCNyGxOELITaG04xAIfqJ17Uc5nhLo_6kUm5tVIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Lenovo IdeaCentre Tower 08IAS10 Intel Core Ultra 5 225 (16 GB RAM/Integrated Intel Graphics Graphics/512 GB SSD Capacity/Windows 11 Home (64-bit)) Mini Tower" [ref=e864]
+            - link "Lenovo IdeaCentre Tower 08IAS10 Intel Core Ultra 5 225 ..." [ref=e873] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08ias10-intel-core-ultra-5-225-16-gb-ram-integrated-graphics-graphics-512-ssd-capacity-windows-11-home-64-bit-mini/p/itm30424edc24211?pid=CPUHMQHRVUHH9222&lid=LSTCPUHMQHRVUHH9222FDEYNQ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_27&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHf0tGgpdxFYD8Z7XvYZ2LrBlptyuZCNyGxOELITaG04xAIfqJ17Uc5nhLo_6kUm5tVIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹86,990 ₹89,890 3% off" [ref=e874] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08ias10-intel-core-ultra-5-225-16-gb-ram-integrated-graphics-graphics-512-ssd-capacity-windows-11-home-64-bit-mini/p/itm30424edc24211?pid=CPUHMQHRVUHH9222&lid=LSTCPUHMQHRVUHH9222FDEYNQ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_27&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHf0tGgpdxFYD8Z7XvYZ2LrBlptyuZCNyGxOELITaG04xAIfqJ17Uc5nhLo_6kUm5tVIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e875]:
+                - generic [ref=e876]: ₹86,990
+                - generic [ref=e877]: ₹89,890
+                - generic [ref=e878]: 3% off
+            - generic [ref=e880]:
+              - generic [ref=e881]: Upto
+              - generic [ref=e882]: ₹64,500
+              - generic [ref=e883]: Off on Exchange
+          - generic [ref=e885]:
+            - link [ref=e886] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-03100u012ws-14th-gen-core-3-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit-ms-office/p/itm8584da63c3280?pid=CPUHKUHF32ZRY2RZ&lid=LSTCPUHKUHF32ZRY2RZYTUH7F&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_28&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHe_X6pulzqq80hAv9tpw6vtsSzwJt5ZZrRqPddSwMG0lUJ9-YL4kNRzA6B4GzGvzJSED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS V501 Mini Tower PC, (V501MV-03100U012WS), 14th Gen Core 3 (8 GB RAM/Intel Integrated UHD Graphics/512 GB SSD Capacity/Windows 11 Home (64-bit)) Mini Tower with MS Office" [ref=e890]
+            - link "ASUS V501 Mini Tower PC, (V501MV-03100U012WS), 14th Gen..." [ref=e899] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-03100u012ws-14th-gen-core-3-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit-ms-office/p/itm8584da63c3280?pid=CPUHKUHF32ZRY2RZ&lid=LSTCPUHKUHF32ZRY2RZYTUH7F&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_28&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHe_X6pulzqq80hAv9tpw6vtsSzwJt5ZZrRqPddSwMG0lUJ9-YL4kNRzA6B4GzGvzJSED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹56,990 ₹81,990 30% off" [ref=e900] [cursor=pointer]:
+              - /url: /asus-v501-mini-tower-pc-v501mv-03100u012ws-14th-gen-core-3-8-gb-ram-intel-integrated-uhd-graphics-512-ssd-capacity-windows-11-home-64-bit-ms-office/p/itm8584da63c3280?pid=CPUHKUHF32ZRY2RZ&lid=LSTCPUHKUHF32ZRY2RZYTUH7F&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_28&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHe_X6pulzqq80hAv9tpw6vtsSzwJt5ZZrRqPddSwMG0lUJ9-YL4kNRzA6B4GzGvzJSED0jC6zfaPtCULXCNs6Ny&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e901]:
+                - generic [ref=e902]: ₹56,990
+                - generic [ref=e903]: ₹81,990
+                - generic [ref=e904]: 30% off
+            - generic [ref=e906]:
+              - generic [ref=e907]: Upto
+              - generic [ref=e908]: ₹42,100
+              - generic [ref=e909]: Off on Exchange
+        - generic [ref=e911]:
+          - generic [ref=e913]:
+            - link [ref=e914] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-bqal-lt-intel-4-cores-4-threads-6mb-cache-3-40-ghz-mini-pc-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm7c8d760e557a2?pid=CPUHT3QXZMCJFEVD&lid=LSTCPUHT3QXZMCJFEVD2GIJFV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_29&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3QXZMCJFEVD.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM 7th Generation Core™ i5 [BQAL-LT] Intel® Core™ i5 [4 Cores, 4 Threads, 6MB Cache, 3.40 GHz] - Mini PC (8 GB RAM/Intel® UHD 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e918]
+            - link "SMARTLAM 7th Generation Core™ i5 [BQAL-LT] Intel® Core™..." [ref=e923] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-bqal-lt-intel-4-cores-4-threads-6mb-cache-3-40-ghz-mini-pc-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm7c8d760e557a2?pid=CPUHT3QXZMCJFEVD&lid=LSTCPUHT3QXZMCJFEVD2GIJFV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_29&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3QXZMCJFEVD.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹30,904 ₹61,808 50% off" [ref=e924] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-bqal-lt-intel-4-cores-4-threads-6mb-cache-3-40-ghz-mini-pc-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itm7c8d760e557a2?pid=CPUHT3QXZMCJFEVD&lid=LSTCPUHT3QXZMCJFEVD2GIJFV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_29&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT3QXZMCJFEVD.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e925]:
+                - generic [ref=e926]: ₹30,904
+                - generic [ref=e927]: ₹61,808
+                - generic [ref=e928]: 50% off
+            - generic [ref=e929]: Bank Offer
+          - generic [ref=e933]:
+            - link [ref=e934] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-processor-4-cores-4-threads-6mb-smart-cache-3-40-ghz-cgkb-lt-mini-desktop-7th-generation-core-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm3809e06cbc9e2?pid=CPUHTBXRY98KHZ7F&lid=LSTCPUHTBXRY98KHZ7FACWWOS&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_30&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTBXRY98KHZ7F.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "TURTLE TECHSAI Core™ i5 Processor [4 Cores, 4 Threads, 6MB Smart Cache, 3.40 GHz] [CGKB-LT] Mini Desktop | 7th Generation Core i5 (8 GB RAM/Intel® UHD 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Ultra Tower with MS Office" [ref=e938]
+            - link "TURTLE TECHSAI Core™ i5 Processor [4 Cores, 4 Threads, ..." [ref=e943] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-processor-4-cores-4-threads-6mb-smart-cache-3-40-ghz-cgkb-lt-mini-desktop-7th-generation-core-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm3809e06cbc9e2?pid=CPUHTBXRY98KHZ7F&lid=LSTCPUHTBXRY98KHZ7FACWWOS&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_30&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTBXRY98KHZ7F.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹29,267 ₹58,580 50% off" [ref=e944] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-processor-4-cores-4-threads-6mb-smart-cache-3-40-ghz-cgkb-lt-mini-desktop-7th-generation-core-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm3809e06cbc9e2?pid=CPUHTBXRY98KHZ7F&lid=LSTCPUHTBXRY98KHZ7FACWWOS&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_30&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTBXRY98KHZ7F.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e945]:
+                - generic [ref=e946]: ₹29,267
+                - generic [ref=e947]: ₹58,580
+                - generic [ref=e948]: 50% off
+            - generic [ref=e949]: Bank Offer
+          - generic [ref=e953]:
+            - link [ref=e954] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irr9-intel-core-i3-14100-8-gb-ram-integrated-uhd-graphics-730-graphics-512-ssd-capacity-windows-11-home-64-bit-mini-ms-office/p/itmc0f181788c989?pid=CPUHZJS8XGVNTAPJ&lid=LSTCPUHZJS8XGVNTAPJO6FDMP&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_31&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeK_SkFHP0VTp4LtcCtgPhc2AUMNDkgeADgwgeRmgsyjAiN09aFkl_5ewNFvrbrt4xIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "Lenovo IdeaCentre Tower 08IRR9 Intel Core i3-14100 (8 GB RAM/Integrated Intel UHD Graphics 730 Graphics/512 GB SSD Capacity/Windows 11 Home (64-bit)) Mini Tower with MS Office" [ref=e958]
+            - link "Lenovo IdeaCentre Tower 08IRR9 Intel Core i3-14100 (8 G..." [ref=e967] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irr9-intel-core-i3-14100-8-gb-ram-integrated-uhd-graphics-730-graphics-512-ssd-capacity-windows-11-home-64-bit-mini-ms-office/p/itmc0f181788c989?pid=CPUHZJS8XGVNTAPJ&lid=LSTCPUHZJS8XGVNTAPJO6FDMP&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_31&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeK_SkFHP0VTp4LtcCtgPhc2AUMNDkgeADgwgeRmgsyjAiN09aFkl_5ewNFvrbrt4xIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹69,990 ₹1,27,690 45% off" [ref=e968] [cursor=pointer]:
+              - /url: /lenovo-ideacentre-tower-08irr9-intel-core-i3-14100-8-gb-ram-integrated-uhd-graphics-730-graphics-512-ssd-capacity-windows-11-home-64-bit-mini-ms-office/p/itmc0f181788c989?pid=CPUHZJS8XGVNTAPJ&lid=LSTCPUHZJS8XGVNTAPJO6FDMP&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_31&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeK_SkFHP0VTp4LtcCtgPhc2AUMNDkgeADgwgeRmgsyjAiN09aFkl_5ewNFvrbrt4xIB5LY1SzlD2qBfw6gFC5A&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e969]:
+                - generic [ref=e970]: ₹69,990
+                - generic [ref=e971]: ₹1,27,690
+                - generic [ref=e972]: 45% off
+            - generic [ref=e974]:
+              - generic [ref=e975]: Upto
+              - generic [ref=e976]: ₹48,400
+              - generic [ref=e977]: Off on Exchange
+          - generic [ref=e979]:
+            - link [ref=e980] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i5-14th-gen-core-5-16-gb-ddr5-512-ssd-windows-11-home-23-8-inch-screen-v440va-kbc5002ws/p/itma2dbfbe20a479?pid=AIOHM9FPAV8QUMY4&lid=LSTAIOHM9FPAV8QUMY44HV4YP&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_32&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHc1CRyBYSfuTPhJgYsoTqeCzQz_IPghV4kWZ7_P0_SnVL9XFJkpi7mFyqZN0MxklO2H1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Basic* , (i5 14th Gen) Core 5 (16 GB DDR5/512 GB SSD/Windows 11 Home/23.8 Inch Screen/V440VA-KBC5002WS)" [ref=e984]
+            - link "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Bas..." [ref=e993] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i5-14th-gen-core-5-16-gb-ddr5-512-ssd-windows-11-home-23-8-inch-screen-v440va-kbc5002ws/p/itma2dbfbe20a479?pid=AIOHM9FPAV8QUMY4&lid=LSTAIOHM9FPAV8QUMY44HV4YP&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_32&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHc1CRyBYSfuTPhJgYsoTqeCzQz_IPghV4kWZ7_P0_SnVL9XFJkpi7mFyqZN0MxklO2H1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e994]:
+              - generic [ref=e995]: "4.9"
+              - text: (7)
+            - link "₹94,990 ₹1,58,990 40% off" [ref=e1000] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i5-14th-gen-core-5-16-gb-ddr5-512-ssd-windows-11-home-23-8-inch-screen-v440va-kbc5002ws/p/itma2dbfbe20a479?pid=AIOHM9FPAV8QUMY4&lid=LSTAIOHM9FPAV8QUMY44HV4YP&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_32&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHc1CRyBYSfuTPhJgYsoTqeCzQz_IPghV4kWZ7_P0_SnVL9XFJkpi7mFyqZN0MxklO2H1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1001]:
+                - generic [ref=e1002]: ₹94,990
+                - generic [ref=e1003]: ₹1,58,990
+                - generic [ref=e1004]: 40% off
+            - generic [ref=e1006]:
+              - generic [ref=e1007]: Upto
+              - generic [ref=e1008]: ₹64,500
+              - generic [ref=e1009]: Off on Exchange
+        - generic [ref=e1011]:
+          - generic [ref=e1013]:
+            - link [ref=e1014] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-generation-processor-bfrx-lt-mini-desktop-7th-generation-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm748955bbdd95e?pid=CPUHTAWVXGHZEXSX&lid=LSTCPUHTAWVXGHZEXSXSU0JPV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_33&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAWVXGHZEXSX.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "TURTLE TECHSAI Core™ i5 (7th Generation) Processor [BFRX-LT] Mini Desktop | 7th Generation Core™ i5 (8 GB RAM/Intel® HD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Ultra Tower with MS Office" [ref=e1018]
+            - link "TURTLE TECHSAI Core™ i5 (7th Generation) Processor [BFR..." [ref=e1023] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-generation-processor-bfrx-lt-mini-desktop-7th-generation-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm748955bbdd95e?pid=CPUHTAWVXGHZEXSX&lid=LSTCPUHTAWVXGHZEXSXSU0JPV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_33&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAWVXGHZEXSX.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹31,241 ₹62,484 50% off" [ref=e1024] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-generation-processor-bfrx-lt-mini-desktop-7th-generation-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm748955bbdd95e?pid=CPUHTAWVXGHZEXSX&lid=LSTCPUHTAWVXGHZEXSXSU0JPV&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_33&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAWVXGHZEXSX.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1025]:
+                - generic [ref=e1026]: ₹31,241
+                - generic [ref=e1027]: ₹62,484
+                - generic [ref=e1028]: 50% off
+            - generic [ref=e1029]: Bank Offer
+          - generic [ref=e1033]:
+            - link [ref=e1034] [cursor=pointer]:
+              - /url: /device-st-soultech-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-cdaz-lt-mini-computer-intel-core-7500-quad-processor-8-gb-ram-intel-uhd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm2bb732428cea3?pid=CPUHT9RY5H2FGHH7&lid=LSTCPUHT9RY5H2FGHH7SSXIYB&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_34&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT9RY5H2FGHH7.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "DEVICE OF ST SOULTECH Core™ i5 7th Gen [4 Cores, 4 Threads, 6MB Cache, Up to 3.80 GHz] [CDAZ-LT] Mini Computer Intel Core i5 - 7500 Quad Core Processor (8 GB RAM/Intel UHD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Ultra Tower with MS Office" [ref=e1038]
+            - link "DEVICE OF ST SOULTECH Core™ i5 7th Gen [4 Cores, 4 Thre..." [ref=e1043] [cursor=pointer]:
+              - /url: /device-st-soultech-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-cdaz-lt-mini-computer-intel-core-7500-quad-processor-8-gb-ram-intel-uhd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm2bb732428cea3?pid=CPUHT9RY5H2FGHH7&lid=LSTCPUHT9RY5H2FGHH7SSXIYB&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_34&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT9RY5H2FGHH7.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹32,024 ₹64,052 50% off" [ref=e1044] [cursor=pointer]:
+              - /url: /device-st-soultech-core-i5-7th-gen-4-cores-4-threads-6mb-cache-up-3-80-ghz-cdaz-lt-mini-computer-intel-core-7500-quad-processor-8-gb-ram-intel-uhd-630-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm2bb732428cea3?pid=CPUHT9RY5H2FGHH7&lid=LSTCPUHT9RY5H2FGHH7SSXIYB&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_34&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT9RY5H2FGHH7.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1045]:
+                - generic [ref=e1046]: ₹32,024
+                - generic [ref=e1047]: ₹64,052
+                - generic [ref=e1048]: 50% off
+            - generic [ref=e1049]: Bank Offer
+          - generic [ref=e1053]:
+            - link [ref=e1054] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-generation-processor-cszb-lt-mini-desktop-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmf8ae2fd8cc54e?pid=CPUHT858CSDZXA7X&lid=LSTCPUHT858CSDZXA7XV4P7BZ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_35&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT858CSDZXA7X.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "TURTLE TECHSAI Core i5 (7th Generation) Processor [CSZB-LT] Mini Desktop - Core i5 (7th Generation) Processor (8 GB RAM/Intel® HD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e1058]
+            - link "TURTLE TECHSAI Core i5 (7th Generation) Processor [CSZB..." [ref=e1063] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-generation-processor-cszb-lt-mini-desktop-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmf8ae2fd8cc54e?pid=CPUHT858CSDZXA7X&lid=LSTCPUHT858CSDZXA7XV4P7BZ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_35&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT858CSDZXA7X.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹27,791 ₹55,584 50% off" [ref=e1064] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-7th-generation-processor-cszb-lt-mini-desktop-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmf8ae2fd8cc54e?pid=CPUHT858CSDZXA7X&lid=LSTCPUHT858CSDZXA7XV4P7BZ&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_35&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT858CSDZXA7X.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1065]:
+                - generic [ref=e1066]: ₹27,791
+                - generic [ref=e1067]: ₹55,584
+                - generic [ref=e1068]: 50% off
+            - generic [ref=e1069]: Bank Offer
+          - generic [ref=e1073]:
+            - link [ref=e1074] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-axup-lt-7th-generation-processor-mini-desktop-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmaefd4f8ac1c71?pid=CPUHT45WRXF8UKWB&lid=LSTCPUHT45WRXF8UKWB4NGYMC&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_36&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT45WRXF8UKWB.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM 7th Generation Core™ i5 [AXUP-LT] Core™ i5 (7th Generation) Processor | Mini Desktop (8 GB RAM/Intel® HD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e1078]
+            - link "SMARTLAM 7th Generation Core™ i5 [AXUP-LT] Core™ i5 (7t..." [ref=e1083] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-axup-lt-7th-generation-processor-mini-desktop-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmaefd4f8ac1c71?pid=CPUHT45WRXF8UKWB&lid=LSTCPUHT45WRXF8UKWB4NGYMC&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_36&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT45WRXF8UKWB.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹28,583 ₹57,168 50% off" [ref=e1084] [cursor=pointer]:
+              - /url: /smartlam-7th-generation-core-i5-axup-lt-7th-generation-processor-mini-desktop-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmaefd4f8ac1c71?pid=CPUHT45WRXF8UKWB&lid=LSTCPUHT45WRXF8UKWB4NGYMC&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_36&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT45WRXF8UKWB.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1085]:
+                - generic [ref=e1086]: ₹28,583
+                - generic [ref=e1087]: ₹57,168
+                - generic [ref=e1088]: 50% off
+            - generic [ref=e1089]: Bank Offer
+        - generic [ref=e1093]:
+          - generic [ref=e1095]:
+            - link [ref=e1096] [cursor=pointer]:
+              - /url: /asus-aio-v400-2026-vm441qa-touch-screen-copilot-pc-ai-snapdragon-x-16-gb-lpddr5-512-ssd-windows-11-home-23-8-inch-screen-vm441qa-twap001ws/p/itmacad4c19a564b?pid=AIOHMGB6MFYWH4ZA&lid=LSTAIOHMGB6MFYWH4ZAGCRXF4&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_37&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeuyVZ2N98PQuoXvGZ-DF9_6h-caHwwnIBZ6c6oIKXNRnDfYdca9VvPM0wfhyZXyJ-H1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS AiO V400 (2026), VM441QA with Touch screen, Copilot + PC, AI PC, Snapdragon X (16 GB LPDDR5/512 GB SSD/Windows 11 Home/23.8 Inch Screen/VM441QA-TWAP001WS)" [ref=e1100]
+            - link "ASUS AiO V400 (2026), VM441QA with Touch screen, Copilo..." [ref=e1109] [cursor=pointer]:
+              - /url: /asus-aio-v400-2026-vm441qa-touch-screen-copilot-pc-ai-snapdragon-x-16-gb-lpddr5-512-ssd-windows-11-home-23-8-inch-screen-vm441qa-twap001ws/p/itmacad4c19a564b?pid=AIOHMGB6MFYWH4ZA&lid=LSTAIOHMGB6MFYWH4ZAGCRXF4&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_37&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeuyVZ2N98PQuoXvGZ-DF9_6h-caHwwnIBZ6c6oIKXNRnDfYdca9VvPM0wfhyZXyJ-H1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e1110]:
+              - generic [ref=e1111]: "4.3"
+              - text: (6)
+            - link "₹83,990 ₹1,82,990 54% off" [ref=e1114] [cursor=pointer]:
+              - /url: /asus-aio-v400-2026-vm441qa-touch-screen-copilot-pc-ai-snapdragon-x-16-gb-lpddr5-512-ssd-windows-11-home-23-8-inch-screen-vm441qa-twap001ws/p/itmacad4c19a564b?pid=AIOHMGB6MFYWH4ZA&lid=LSTAIOHMGB6MFYWH4ZAGCRXF4&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_37&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHeuyVZ2N98PQuoXvGZ-DF9_6h-caHwwnIBZ6c6oIKXNRnDfYdca9VvPM0wfhyZXyJ-H1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1115]:
+                - generic [ref=e1116]: ₹83,990
+                - generic [ref=e1117]: ₹1,82,990
+                - generic [ref=e1118]: 54% off
+            - generic [ref=e1120]:
+              - generic [ref=e1121]: Upto
+              - generic [ref=e1122]: ₹58,050
+              - generic [ref=e1123]: Off on Exchange
+          - generic [ref=e1125]:
+            - link [ref=e1126] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kbc3005ws/p/itm24aef5f8074e1?pid=AIOHM9FPZ56BQJ4J&lid=LSTAIOHM9FPZ56BQJ4JTZZCCK&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_38&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcQHpwTjrxzl8vK7lDwP80rGI5F3d_AMA62oxYRZpFPtWeKt2AreDqxWzSV0_ZQYreH1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Basic*, (i3 14th Gen) Core 3 (8 GB DDR5/256 GB SSD/Windows 11 Home/23.8 Inch Screen/V440VAB-KBC3005WS)" [ref=e1130]
+            - link "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Bas..." [ref=e1139] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kbc3005ws/p/itm24aef5f8074e1?pid=AIOHM9FPZ56BQJ4J&lid=LSTAIOHM9FPZ56BQJ4JTZZCCK&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_38&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcQHpwTjrxzl8vK7lDwP80rGI5F3d_AMA62oxYRZpFPtWeKt2AreDqxWzSV0_ZQYreH1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - generic [ref=e1140]:
+              - generic [ref=e1141]: "4.1"
+              - text: (21)
+            - link "₹65,990 ₹1,12,990 41% off" [ref=e1146] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kbc3005ws/p/itm24aef5f8074e1?pid=AIOHM9FPZ56BQJ4J&lid=LSTAIOHM9FPZ56BQJ4JTZZCCK&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_38&otracker=search&otracker1=search&fm=organic&iid=en_w2Y9GH81PjLOLp4olmxaKDT75w_ozw32gUsdbElEsHcQHpwTjrxzl8vK7lDwP80rGI5F3d_AMA62oxYRZpFPtWeKt2AreDqxWzSV0_ZQYreH1Lg6YjHuhAdaspmK3uZT&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1147]:
+                - generic [ref=e1148]: ₹65,990
+                - generic [ref=e1149]: ₹1,12,990
+                - generic [ref=e1150]: 41% off
+            - generic [ref=e1152]:
+              - generic [ref=e1153]: Upto
+              - generic [ref=e1154]: ₹48,400
+              - generic [ref=e1155]: Off on Exchange
+          - generic [ref=e1157]:
+            - link [ref=e1158] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-processor-4-cores-4-threads-6mb-cache-3-40-ghz-bkyn-lt-mini-desktop-7th-generation-core-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm770ae0dddd482?pid=CPUHTAYCHYRUEH65&lid=LSTCPUHTAYCHYRUEH65NTWA15&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_39&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAYCHYRUEH65.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "TURTLE TECHSAI Core™ i5 Processor [4 Cores, 4 Threads, 6MB Cache, 3.40 GHz] [BKYN-LT] Mini Desktop - 7th Generation Core i5 Processor (8 GB RAM/Intel® UHD 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Ultra Tower with MS Office" [ref=e1162]
+            - link "TURTLE TECHSAI Core™ i5 Processor [4 Cores, 4 Threads, ..." [ref=e1167] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-processor-4-cores-4-threads-6mb-cache-3-40-ghz-bkyn-lt-mini-desktop-7th-generation-core-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm770ae0dddd482?pid=CPUHTAYCHYRUEH65&lid=LSTCPUHTAYCHYRUEH65NTWA15&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_39&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAYCHYRUEH65.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹29,793 ₹59,588 50% off" [ref=e1168] [cursor=pointer]:
+              - /url: /turtle-techsai-core-i5-processor-4-cores-4-threads-6mb-cache-3-40-ghz-bkyn-lt-mini-desktop-7th-generation-core-8-gb-ram-intel-uhd-4k-graphics-256-ssd-capacity-windows-11-pro-ultra-tower-ms-office/p/itm770ae0dddd482?pid=CPUHTAYCHYRUEH65&lid=LSTCPUHTAYCHYRUEH65NTWA15&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_39&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHTAYCHYRUEH65.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1169]:
+                - generic [ref=e1170]: ₹29,793
+                - generic [ref=e1171]: ₹59,588
+                - generic [ref=e1172]: 50% off
+            - generic [ref=e1173]: Bank Offer
+          - generic [ref=e1177]:
+            - link [ref=e1178] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-generation-processor-aeln-lt-mini-desktop-core-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmf47d34711051e?pid=CPUHT4HBX7EMY3FG&lid=LSTCPUHT4HBX7EMY3FG3S6HS6&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_40&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4HBX7EMY3FG.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - img "SMARTLAM Core i5 (7th Generation) Processor [AELN-LT] Mini Desktop Core™ i5 (7th Generation) (8 GB RAM/Intel® HD 630 4K Graphics/256 GB SSD Capacity/Windows 11 Pro) Microtower with MS Office" [ref=e1182]
+            - link "SMARTLAM Core i5 (7th Generation) Processor [AELN-LT] M..." [ref=e1187] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-generation-processor-aeln-lt-mini-desktop-core-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmf47d34711051e?pid=CPUHT4HBX7EMY3FG&lid=LSTCPUHT4HBX7EMY3FG3S6HS6&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_40&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4HBX7EMY3FG.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+            - link "₹30,502 ₹61,008 50% off" [ref=e1188] [cursor=pointer]:
+              - /url: /smartlam-core-i5-7th-generation-processor-aeln-lt-mini-desktop-core-8-gb-ram-intel-hd-630-4k-graphics-256-ssd-capacity-windows-11-pro-microtower-ms-office/p/itmf47d34711051e?pid=CPUHT4HBX7EMY3FG&lid=LSTCPUHT4HBX7EMY3FG3S6HS6&marketplace=FLIPKART&q=macmini&store=6bo%2Fnl4%2Fokr&srno=s_1_40&otracker=search&otracker1=search&fm=organic&iid=8f141636-cc80-49f6-a0ae-5ef8f783e467.CPUHT4HBX7EMY3FG.SEARCH&ppt=browse&ppn=browse&ssid=csmaw2c33k0000001798049580313&qH=09c298867ce832b5&ov_redirect=true&ov_redirect=true
+              - generic [ref=e1189]:
+                - generic [ref=e1190]: ₹30,502
+                - generic [ref=e1191]: ₹61,008
+                - generic [ref=e1192]: 50% off
+            - generic [ref=e1193]: Bank Offer
+        - generic [ref=e1198]:
+          - generic [ref=e1199]: Page 1 of 46
+          - navigation [ref=e1200]:
+            - link "1" [ref=e1201] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=1
+            - link "2" [ref=e1202] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=2
+            - link "3" [ref=e1203] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=3
+            - link "4" [ref=e1204] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=4
+            - link "5" [ref=e1205] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=5
+            - link "6" [ref=e1206] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=6
+            - link "7" [ref=e1207] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=7
+            - link "8" [ref=e1208] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=8
+            - link "9" [ref=e1209] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=9
+            - link "10" [ref=e1210] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=10
+            - link "Next" [ref=e1211] [cursor=pointer]:
+              - /url: /search?q=macmini&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=2
+        - generic [ref=e1213]:
+          - text: Did you find what you were looking for?
+          - generic [ref=e1214]:
+            - generic [ref=e1215] [cursor=pointer]: "Yes"
+            - generic [ref=e1216] [cursor=pointer]: "No"
+    - generic [ref=e1218]:
+      - generic [ref=e1219]: Reviews for Popular Mac Mini
+      - generic [ref=e1220]:
+        - generic [ref=e1221]:
+          - generic [ref=e1223]:
+            - img "Apple Mac mini MHQL4HN/A - Mac OS, M6, M6, 0 GB Graphics Card, 16 GB NA, 512 GB SSD Mini PC"
+          - generic [ref=e1224]:
+            - link "1. Apple Mac mini MHQL4HN/A - ... 4.7 15 Ratings&6 Reviews ₹1,09,990 11% off" [ref=e1225] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhql4hn-a-os-m6-0-gb-graphics-card-16-na-512-ssd-pc/p/itma7b12a48799a9?pid=MPCHQMCBFTTQPBDW&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1226]: 1. Apple Mac mini MHQL4HN/A - ...
+              - generic [ref=e1228]:
+                - generic [ref=e1229]: "4.7"
+                - generic [ref=e1231]:
+                  - text: 15 Ratings
+                  - generic [ref=e1232]: "&6 Reviews"
+              - generic [ref=e1234]:
+                - generic [ref=e1235]: ₹1,09,990
+                - generic [ref=e1236]: 11% off
+            - list [ref=e1237]:
+              - listitem [ref=e1238]: Mac OS
+              - listitem [ref=e1239]: 0 GHz Speed
+              - listitem [ref=e1240]: Cache Memory 0 MB
+        - generic [ref=e1241]:
+          - generic [ref=e1242]: Most Helpful Review
+          - generic [ref=e1244]:
+            - generic [ref=e1245]:
+              - generic [ref=e1246]: "5"
+              - paragraph [ref=e1248]: Worth every penny
+            - generic [ref=e1249]: Product geniune apple and sealed packed
+            - generic [ref=e1254]:
+              - paragraph [ref=e1255]: Bhavesh Kothari
+              - paragraph [ref=e1260]: Certified Buyer
+              - paragraph [ref=e1261]: 16 days ago
+        - generic [ref=e1262]:
+          - generic [ref=e1263]: Recent Review
+          - generic [ref=e1265]:
+            - generic [ref=e1266]:
+              - generic [ref=e1267]: "5"
+              - paragraph [ref=e1269]: Must buy!
+            - generic [ref=e1272]:
+              - generic [ref=e1273]: Apple Mac mini M6 (2026) is a very powerful compact desktop. For professional trading, multiple charts, browser multitasking and your Samsung Odyssey G9 49-i...
+              - generic [ref=e1274] [cursor=pointer]: Read full review
+            - generic [ref=e1276]:
+              - paragraph [ref=e1277]: SATHISHKUMAR B
+              - paragraph [ref=e1282]: Certified Buyer
+              - paragraph [ref=e1283]: 13 days ago
+      - generic [ref=e1284]:
+        - generic [ref=e1285]:
+          - generic [ref=e1287]:
+            - img "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Basic*, (i3 14th Gen) Core 3 (8 GB DDR5/256 GB SSD/Windows 11 Home/23.8 Inch Screen/V440VAB-KBC3005WS)"
+          - generic [ref=e1288]:
+            - link "2. ASUS AiO V400 Series,(2026)... 4.1 21 Ratings&1 Reviews ₹65,990 41% off" [ref=e1289] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kbc3005ws/p/itm24aef5f8074e1?pid=AIOHM9FPZ56BQJ4J&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1290]: 2. ASUS AiO V400 Series,(2026)...
+              - generic [ref=e1292]:
+                - generic [ref=e1293]: "4.1"
+                - generic [ref=e1295]:
+                  - text: 21 Ratings
+                  - generic [ref=e1296]: "&1 Reviews"
+              - generic [ref=e1298]:
+                - generic [ref=e1299]: ₹65,990
+                - generic [ref=e1300]: 41% off
+            - list [ref=e1301]:
+              - listitem [ref=e1302]: Windows 11 Home
+              - listitem [ref=e1303]: Intel Core 3
+              - listitem [ref=e1304]: RAM 8 GB DDR5
+        - generic [ref=e1305]:
+          - generic [ref=e1306]: Most Helpful Review
+          - generic [ref=e1308]:
+            - generic [ref=e1309]:
+              - generic [ref=e1310]: "4"
+              - paragraph [ref=e1312]: Terrific purchase
+            - generic [ref=e1313]: Very good
+            - generic [ref=e1318]:
+              - paragraph [ref=e1319]: ravi karunya
+              - paragraph [ref=e1324]: Certified Buyer
+              - paragraph [ref=e1325]: 2 months ago
+        - generic [ref=e1326]:
+          - generic [ref=e1327]: Recent Review
+          - generic [ref=e1329]:
+            - generic [ref=e1330]:
+              - generic [ref=e1331]: "4"
+              - paragraph [ref=e1333]: Terrific purchase
+            - generic [ref=e1334]: Very good
+            - generic [ref=e1339]:
+              - paragraph [ref=e1340]: ravi karunya
+              - paragraph [ref=e1345]: Certified Buyer
+              - paragraph [ref=e1346]: 2 months ago
+      - generic [ref=e1347]:
+        - generic [ref=e1348]:
+          - generic [ref=e1350]:
+            - img "ASUS AiO V400 Series,(2026) with Office 2024 + M365 Basic*, (i3 14th Gen) Core 3 (8 GB DDR5/256 GB SSD/Windows 11 Home/23.8 Inch Screen/V440VAB-KWC3006WS) with MS Office"
+          - generic [ref=e1351]:
+            - link "3. ASUS AiO V400 Series,(2026)... 4.5 35 Ratings&2 Reviews ₹65,990 41% off" [ref=e1352] [cursor=pointer]:
+              - /url: /asus-aio-v400-series-2026-office-2024-m365-basic-i3-14th-gen-core-3-8-gb-ddr5-256-ssd-windows-11-home-23-8-inch-screen-v440vab-kwc3006ws-ms/p/itmb61ab001f031c?pid=AIOHNHKVFMCV8XZM&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1353]: 3. ASUS AiO V400 Series,(2026)...
+              - generic [ref=e1355]:
+                - generic [ref=e1356]: "4.5"
+                - generic [ref=e1358]:
+                  - text: 35 Ratings
+                  - generic [ref=e1359]: "&2 Reviews"
+              - generic [ref=e1361]:
+                - generic [ref=e1362]: ₹65,990
+                - generic [ref=e1363]: 41% off
+            - list [ref=e1364]:
+              - listitem [ref=e1365]: Windows 11 Home
+              - listitem [ref=e1366]: Intel Core 3
+              - listitem [ref=e1367]: RAM 8 GB DDR5
+        - generic [ref=e1368]:
+          - generic [ref=e1369]: Most Helpful Review
+          - generic [ref=e1371]:
+            - generic [ref=e1372]:
+              - generic [ref=e1373]: "5"
+              - paragraph [ref=e1375]: Perfect product!
+            - generic [ref=e1376]: One of best Desktop with all advanced features.I love it .Superb Asus..
+            - generic [ref=e1381]:
+              - paragraph [ref=e1382]: Rakesh Singh
+              - paragraph [ref=e1387]: Certified Buyer
+              - paragraph [ref=e1388]: 2 months ago
+        - generic [ref=e1389]:
+          - generic [ref=e1390]: Recent Review
+          - generic [ref=e1392]:
+            - generic [ref=e1393]:
+              - generic [ref=e1394]: "5"
+              - paragraph [ref=e1396]: Perfect product!
+            - generic [ref=e1397]: One of best Desktop with all advanced features.I love it .Superb Asus..
+            - generic [ref=e1402]:
+              - paragraph [ref=e1403]: Rakesh Singh
+              - paragraph [ref=e1408]: Certified Buyer
+              - paragraph [ref=e1409]: 2 months ago
+      - generic [ref=e1410]:
+        - generic [ref=e1411]:
+          - generic [ref=e1413]:
+            - img "Apple Mac mini MHQN4HN/A - Mac OS, M5 Pro, M5 Pro, 0 GB Graphics Card, 24 GB NA, 512 GB SSD Mini PC"
+          - generic [ref=e1414]:
+            - link "4. Apple Mac mini MHQN4HN/A - ... 4.8 6 Ratings&2 Reviews ₹1,98,990 5% off" [ref=e1415] [cursor=pointer]:
+              - /url: /apple-mac-mini-mhqn4hn-a-os-m5-pro-0-gb-graphics-card-24-na-512-ssd-pc/p/itm8ce4dadec6f73?pid=MPCHQMDBFV4H2GFG&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1416]: 4. Apple Mac mini MHQN4HN/A - ...
+              - generic [ref=e1418]:
+                - generic [ref=e1419]: "4.8"
+                - generic [ref=e1421]:
+                  - text: 6 Ratings
+                  - generic [ref=e1422]: "&2 Reviews"
+              - generic [ref=e1424]:
+                - generic [ref=e1425]: ₹1,98,990
+                - generic [ref=e1426]: 5% off
+            - list [ref=e1427]:
+              - listitem [ref=e1428]: Mac OS
+              - listitem [ref=e1429]: 0 GHz Speed
+              - listitem [ref=e1430]: Cache Memory 0 MB
+        - generic [ref=e1431]:
+          - generic [ref=e1432]: Most Helpful Review
+          - generic [ref=e1434]:
+            - generic [ref=e1435]:
+              - generic [ref=e1436]: "5"
+              - paragraph [ref=e1438]: Just wow!
+            - generic [ref=e1439]: Powerful machine bit costly but worth it
+            - generic [ref=e1444]:
+              - paragraph [ref=e1445]: Vinayak Bongarge
+              - paragraph [ref=e1450]: Certified Buyer
+              - paragraph [ref=e1451]: 2 months ago
+        - generic [ref=e1452]:
+          - generic [ref=e1453]: Recent Review
+          - generic [ref=e1455]:
+            - generic [ref=e1456]:
+              - generic [ref=e1457]: "5"
+              - paragraph [ref=e1459]: Just wow!
+            - generic [ref=e1460]: Powerful machine bit costly but worth it
+            - generic [ref=e1465]:
+              - paragraph [ref=e1466]: Vinayak Bongarge
+              - paragraph [ref=e1471]: Certified Buyer
+              - paragraph [ref=e1472]: 2 months ago
+      - generic [ref=e1473]:
+        - generic [ref=e1474]:
+          - generic [ref=e1476]:
+            - img "Apple Mac Mini (MGNT3HN/A) M1 Chip (8 GB RAM/integrated 8-core GPU Graphics/512 GB SSD Capacity/Mac OS Big Sur) Microtower"
+          - generic [ref=e1477]:
+            - link "5. Apple Mac Mini (MGNT3HN/A) ... 4.7 98 Ratings&8 Reviews ₹84,900" [ref=e1478] [cursor=pointer]:
+              - /url: /apple-mac-mini-mgnt3hn-a-m1-chip-8-gb-ram-integrated-8-core-gpu-graphics-512-ssd-capacity-mac-os-big-sur-microtower/p/itme7675cf277b41?pid=CPUFXESGGTTGEWZA&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1479]: 5. Apple Mac Mini (MGNT3HN/A) ...
+              - generic [ref=e1481]:
+                - generic [ref=e1482]: "4.7"
+                - generic [ref=e1484]:
+                  - text: 98 Ratings
+                  - generic [ref=e1485]: "&8 Reviews"
+              - generic [ref=e1486]: ₹84,900
+            - list [ref=e1489]:
+              - listitem [ref=e1490]: "Processor Type: Apple 3.6 GHz"
+              - listitem [ref=e1491]: integrated 8-core GPU Graphics
+              - listitem [ref=e1492]: Octa Core Microtower
+        - generic [ref=e1493]:
+          - generic [ref=e1494]: Most Helpful Review
+          - generic [ref=e1496]:
+            - generic [ref=e1497]:
+              - generic [ref=e1498]: "5"
+              - paragraph [ref=e1500]: Fabulous!
+            - generic [ref=e1501]: Fast. Feel the power of M1
+            - generic [ref=e1506]:
+              - paragraph [ref=e1507]: Kamlesh bisht
+              - paragraph [ref=e1512]: Certified Buyer
+              - paragraph [ref=e1513]: Apr, 2021
+        - generic [ref=e1514]:
+          - generic [ref=e1515]: Recent Review
+          - generic [ref=e1517]:
+            - generic [ref=e1518]:
+              - generic [ref=e1519]: "5"
+              - paragraph [ref=e1521]: Terrific
+            - generic [ref=e1522]: Am outstanding computer of the new generation
+            - generic [ref=e1527]:
+              - paragraph [ref=e1528]: Vijay Kanta
+              - paragraph [ref=e1533]: Certified Buyer
+              - paragraph [ref=e1534]: Oct, 2022
+  - contentinfo [ref=e1535]:
+    - generic [ref=e1537]:
+      - generic [ref=e1538]:
+        - generic [ref=e1539]:
+          - generic [ref=e1540]: ABOUT
+          - link "Contact Us" [ref=e1541] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=e1542] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=e1543] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=e1544] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=e1545] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=e1546] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=e1547]:
+          - generic [ref=e1548]: GROUP COMPANIES
+          - link "Myntra" [ref=e1549] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=e1550] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=e1551] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=e1552]:
+          - generic [ref=e1553]: HELP
+          - link "Payments" [ref=e1554] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=e1555] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=e1556] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=e1557] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=e1558]:
+          - generic [ref=e1559]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=e1560] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=e1561] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=e1562] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=e1563] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=e1564] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=e1565] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=e1566] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+          - link "FSSAI Food Safety Connect App" [ref=e1567] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+          - link "Dark Pattern Self-Audit Certification" [ref=e1568] [cursor=pointer]:
+            - /url: https://static-assets-web.flixcart.com/apex-static/pdfs/declaration-fkn-dark-pattern-guidelines-4-1.pdf
+        - generic [ref=e1570]:
+          - generic [ref=e1571]: "Mail Us:"
+          - generic [ref=e1574]:
+            - paragraph [ref=e1575]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1576]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1577]: Clove Embassy Tech Village,
+            - paragraph [ref=e1578]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1579]: Bengaluru, 560103,
+            - paragraph [ref=e1580]: Karnataka, India
+          - generic [ref=e1581]: Social
+          - generic [ref=e1582]:
+            - link [ref=e1584] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+            - link [ref=e1587] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+            - link [ref=e1590] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+            - link [ref=e1593] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+        - generic [ref=e1596]:
+          - generic [ref=e1597]: "Registered Office Address:"
+          - generic [ref=e1600]:
+            - paragraph [ref=e1601]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1602]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1603]: Clove Embassy Tech Village,
+            - paragraph [ref=e1604]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1605]: Bengaluru, 560103,
+            - paragraph [ref=e1606]: Karnataka, India
+            - paragraph [ref=e1607]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=e1608]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=e1609] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=e1610] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=e1612]:
+        - link "Become a Seller" [ref=e1615] [cursor=pointer]:
+          - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+        - generic [ref=e1616]: Advertise
+        - link "Gift Cards" [ref=e1620] [cursor=pointer]:
+          - /url: /the-gift-card-store?otracker=footer_navlinks
+        - link "Help Center" [ref=e1623] [cursor=pointer]:
+          - /url: /helpcentre?otracker=footer_navlinks
+        - generic [ref=e1624]: © 2007-2026 Flipkart.com
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect, Locator } from "@playwright/test";
+  2  | const URL = "https://www.flipkart.com/search";
+  3  | test("verify the svg elements", async ({ page }) => {
+  4  |   await page.goto(URL);
+  5  |   await page.locator('input[name="q"]').fill("macmini");
+  6  |   const svgElements: Locator = await page.locator("svg");
+  7  |   await svgElements.first().click();
+> 8  |   await page.waitForLoadState("networkidle");
+     |              ^ Error: page.waitForLoadState: Test timeout of 30000ms exceeded.
+  9  |   const titleResult: Locator = page.locator(
+  10 |     '//div[contains(@data-id,"CPU") or contains(@data-id,"MPC") ]/div/a[2]',
+  11 |   );
+  12 |   for (let i = 0; i < (await titleResult.count()); i++) {
+  13 |     const title: string | null = await titleResult.nth(i).textContent();
+  14 |     console.log(title);
+  15 |   }
+  16 |   await page.pause();
+  17 | });
+  18 | 
+```

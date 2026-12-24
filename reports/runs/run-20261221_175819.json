@@ -1,0 +1,6 @@
+{
+  "runId": "20261221_175819",
+  "tests": {
+    "chromium › LabTask\\10_LoginPractice.spec.ts › LoginTC › Login test": "failed"
+  }
+}

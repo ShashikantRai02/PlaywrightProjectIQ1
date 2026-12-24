@@ -1,0 +1,6 @@
+{
+  "runId": "20261224_155819",
+  "tests": {
+    "chromium › 15_Shadow_DOM\\41_Shadow_DOM.spec.ts › verify the shadow DOM": "passed"
+  }
+}
